@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<style>
+        .animate{
+        background-color: blueviolet;
+        height: 100px;
+        width: 50px;
+        position: absolute;
+
+    }
+
+</style>
+
+<body>
+        <h1 id="one">hello</h1>
+    <button id="two">click</button>
+    <h2 class="head2">heading 2</h2>
+
+
+
+    <p id="text">This is some <b>bold</b> text in a paragraph </p>
+    <button id="show">showText</button>
+    <button id="sho">showHtml</button> 
+      <input type="text">
+    
+
+        <p id="para">This is a paragraph</p>
+    <button id="para1">Click me</button>
+
+    <p id="ush">This is a paragraph</p>
+     
+    <button id="ani">Click Animation Button</button>
+    <br><br>
+     <div class="animate"></div>
+
+
+     <button class="hide">Hide</button>
+    <button class="show">show</button>
+    <p>This is paragraph</p>
+
+    <a  href="https://www.w3schools.com/jquery/jquery_dom_get.asp">W3</a>
+
+
+    •	  <p class="firstp">This is a paragraph</p>
+•	    <p class="secp">This is another paragraph</p>
+•	    <p>Input Field:<input type="text" value="micky"></p>
+•	    <br>
+•	    <button class="te">Set Text</button>
+•	    <button class="html">Set Html</button>
+•	    <button class="val">Set Value</button>
+
+</body>
+<script>
+     $(document).ready(function(){
+            $('#one').click(function(){
+                $(this).hide()
+            })
+
+            $('#two').click(function(){
+                $('h1').show()
+            })
+
+            $('.head2').click(function(){
+                $(this).css('color','red')
+            })
+
+        })
+
+
+
+
+
+            $(document).ready(function(){
+        $('#show').click(function(){
+            // alert("Text:" +$("#text").text());
+        });
+        $('#sho').click(function(){
+            // alert("Html:" +$("b").html());
+        })
+         $(document).ready(function(){
+        $('button').click(function(){
+            // alert($("input").val());
+        })
+    })
+
+    })
+
+
+
+       $(document).ready(function(){
+    $("#para1").click(function(){
+        $("#para").hide();
+    })
+})
+
+
+
+  $(document).ready(function(){
+    $("#ush").mouseleave(function(){
+        // alert("can you say this");
+    })
+})
+      
+
+    $(document).ready(function(){
+        $("#ani").click(function(){
+            $(".animate").animate({left:'250px'});
+        });
+    });
+
+   $(document).ready(function(){
+        $('.hide').click(function(){
+            $('p').hide('slow',function(){
+                $('.show').click(function(){
+             $('p').show();
+                });
+            });
+        });
+})
+
+
+    alert($("a").attr('href'));
+
+
+    $(document).ready(function(){
+            $(".te").click(function(){
+                $(".firstp").text("Hello world!");
+            });
+            $(".html").click(function(){
+                $(".secp").html("Thankyou");
+            });
+            $(".val").click(function(){
+                $("input").val("Mouse");
+            });
+        })
+
+
+
+</script>
+</html>
